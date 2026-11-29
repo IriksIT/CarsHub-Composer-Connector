@@ -1,0 +1,42 @@
+name: Sync to GitHub
+
+on:
+  push:
+    branches:
+      - production
+
+jobs:
+  sync-to-github:
+    runs-on: docker
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: composer validate
+        uses: docker://composer:2
+        with:
+          args: composer validate --no-check-publish
+
+      - name: composer audit
+        uses: docker://composer:2
+        with:
+          args: composer audit --locked
+
+      - name: phpstan
+        uses: docker://webdevops/php:8.4
+        with:
+          args: sh -c "composer install --no-interaction --prefer-dist && ./vendor/bin/phpstan --error-format=github --memory-limit=512M"
+
+      - name: pest tests
+        uses: docker://webdevops/php:8.4
+        with:
+          args: sh -c "composer install --no-interaction --prefer-dist && ./vendor/bin/pest --stop-on-failure"
+
+      - name: push to GitHub
+        uses: docker://alpine/git:latest
+        with:
+          args: sh -c "git fetch --quiet origin --tags && git remote add github https://x-access-token:${GH_PUSH_TOKEN}@github.com/IriksIT/CarsHub-Composer-Connector.git && git push github HEAD:production && git push github --tags"
+        env:
+          GH_PUSH_TOKEN: ${{ secrets.GH_PUSH_TOKEN }}
