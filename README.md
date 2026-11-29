@@ -208,3 +208,4 @@ Run `php artisan carshub:status` to see when each key was last fetched. Run `php
 
 **Events don't update**
 Events refresh every hour. Run `php artisan carshub:sync --type=events --force` to refresh now.
+
