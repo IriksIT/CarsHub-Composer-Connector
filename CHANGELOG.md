@@ -1,3 +1,10 @@
+## [0.5.40] (2026-12-06)
+
+### Dependencies
+
+* **deps:** bump 2 composer packages in modules/composer/carshub-connector (dc2286a)
+* **deps:** bump 2 composer packages (d7926d0)
+
 ## [0.5.39] (2026-12-05)
 
 ### Dependencies
