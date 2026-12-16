@@ -1,3 +1,10 @@
+## [0.5.48] (2026-12-16)
+
+### Dependencies
+
+* **deps:** bump filp/whoops from 2.19.4 to 2.19.5 in modules/composer/carshub-connector (16abd32)
+* **deps:** bump filp/whoops from 2.19.4 to 2.19.5 (a938f6c)
+
 ## [0.5.47] (2026-12-14)
 
 ### Dependencies
