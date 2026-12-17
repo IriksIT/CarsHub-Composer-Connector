@@ -1,3 +1,9 @@
+## [0.5.50] (2026-12-17)
+
+### Bug Fixes
+
+* **deps:** alle composer- en npm-afhankelijkheden bijgewerkt (e651385)
+
 ## [0.5.49] (2026-12-17)
 
 ### Dependencies
