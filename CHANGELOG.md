@@ -1,3 +1,10 @@
+## [0.5.54] (2026-12-21)
+
+### Dependencies
+
+* **deps:** bump league/commonmark from 2.10.14 to 2.10.15 in modules/composer/carshub-connector (e6d8604)
+* **deps:** bump league/commonmark from 2.10.14 to 2.10.15 (a3a123e)
+
 ## [0.5.53] (2026-12-20)
 
 ### Dependencies
