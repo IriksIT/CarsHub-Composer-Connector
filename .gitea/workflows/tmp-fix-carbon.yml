@@ -1,0 +1,29 @@
+name: TMP Fix CVE
+on:
+  workflow_dispatch:
+
+jobs:
+  fix:
+    runs-on: docker
+    container:
+      image: webdevops/php:8.4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: composer update vulnerable packages
+        run: |
+          composer update nesbot/carbon --with-all-dependencies --no-interaction --no-scripts --no-cooldown
+      - name: commit and push
+        run: |
+          git config user.email "deploy-bot@iriks-it.nl"
+          git config user.name "deploy-bot"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore: bump nesbot/carbon (CVE audit fix)"
+            git push "https://deploy-bot:${GT_TOKEN}@git.iriks.casa/iriks-it/CarsHub-Composer-Connector.git" HEAD:production
+          fi
+        env:
+          GT_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
