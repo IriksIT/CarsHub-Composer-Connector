@@ -23,7 +23,7 @@ jobs:
             echo "no changes"
           else
             git commit -m "chore: bump nesbot/carbon (CVE audit fix)"
-            git push "https://deploy-bot:${GT_TOKEN}@git.iriks.casa/iriks-it/CarsHub-Composer-Connector.git" HEAD:production
+            git push "https://deploy-bot:${GT_TOKEN}@git.iriks.casa/iriks-it/CarsHub-Composer-Connector.git" HEAD:fix/carbon-cve-20261227
           fi
         env:
           GT_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
