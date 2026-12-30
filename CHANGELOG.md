@@ -1,3 +1,10 @@
+## [0.5.63] (2026-12-30)
+
+### Dependencies
+
+* **deps:** bump voku/portable-ascii from 2.1.1 to 2.1.2 in modules/composer/carshub-connector (84f59ea)
+* **deps:** bump voku/portable-ascii from 2.1.1 to 2.1.2 (7e899fb)
+
 ## [0.5.62] (2026-12-29)
 
 ### Dependencies
