@@ -1,3 +1,15 @@
+## [0.5.64] (2027-01-01)
+
+### Bug Fixes
+
+* **deps:** bump egulias/email-validator and league/commonmark to resolve security advisories (935c60e)
+
+### Dependencies
+
+* **deps:** bump 3 composer packages in modules/composer/carshub-connector (f8f6038)
+* **deps:** bump 2 composer packages (d12d9cc)
+* **deps:** bump 2 composer packages in modules/composer/carshub-connector (67c600e)
+
 ## [0.5.63] (2026-12-30)
 
 ### Dependencies
