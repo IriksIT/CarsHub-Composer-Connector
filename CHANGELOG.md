@@ -1,3 +1,10 @@
+## [0.5.65] (2027-01-02)
+
+### Dependencies
+
+* **deps:** bump 17 composer packages in modules/composer/carshub-connector (73cd266)
+* **deps:** bump 17 composer packages (16ead32)
+
 ## [0.5.64] (2027-01-01)
 
 ### Bug Fixes
